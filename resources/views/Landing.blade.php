@@ -28,6 +28,8 @@
     <a href="#" class="contact-admin">Hubungi Admin</a>
   </div>
 
+  
+
   <!-- ================== SLIDES WRAPPER ================== -->
   <div class="slides-wrapper">
     <div class="slides" id="slides">
@@ -73,87 +75,127 @@
           </div>
         </div>
 
-        <!-- Kolom Kanan (Why Us & Kerjasama) -->
-        <div class="scroll-section">
-          <h2 class="title-box">Mengapa Harus Kami?</h2>
+<div class="right-section">
+  <!-- Why Us -->
+  <div class="why-us">
+    <h2 class="title-box">Mengapa Harus Kami?</h2>
 
-          <div class="card">
-            <img src="{{ asset('images/why_us-1.png') }}">
-            <div>
-              <h3>Experience</h3>
-              <p>Lebih dari 10 tahun menangani project IT di seluruh Indonesia.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <img src="{{ asset('images/why_us-2.png') }}">
-            <div>
-              <h3>Teknologi Terbaru</h3>
-              <p>Menggunakan teknologi terkini untuk solusi IT Anda.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <img src="{{ asset('images/why_us-3.png') }}">
-            <div>
-              <h3>Konsultasi Gratis</h3>
-              <p>Memberikan solusi IT terbaik tanpa biaya konsultasi.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <img src="{{ asset('images/why_us-4.png') }}">
-            <div>
-              <h3>Garansi Resmi</h3>
-              <p>Dukungan garansi resmi untuk produk & service.</p>
-            </div>
-          </div>
-
-          <h2 class="title-box">Kerja Sama dengan Kami</h2>
-
-          <h3>Komputer & Aksesoris</h3>
-    <div class="logos">
-      <img src="{{ asset('images/inforce.png') }}">
-      <img src="{{ asset('images/epson.png') }}">
-      <img src="{{ asset('images/canon.png') }}">
-      <img src="{{ asset('images/maxel.png') }}">
+    <div class="card">
+      <img src="{{ asset('images/why_us-1.png') }}">
+      <div>
+        <h3>Experience</h3>
+        <p>Lebih dari 10 tahun menangani project IT di seluruh Indonesia.</p>
+      </div>
     </div>
 
-    <h3>Stavolt & Stabilizer</h3>
-    <div class="logos">
-      <img src="{{ asset('images/matsuyama.png') }}">
-      <img src="{{ asset('images/matsunaga.png') }}">
-      <img src="{{ asset('images/yoritsu icon.png') }}">
-      <img src="{{ asset('images/panasonic.png') }}">
+    <div class="card">
+      <img src="{{ asset('images/why_us-2.png') }}">
+      <div>
+        <h3>The Lates Technology</h3>
+        <p>Menggunakan teknologi terkini untuk solusi IT Anda.</p>
+      </div>
     </div>
 
-    <h3>Perangkat jaringan</h3>
-    <div class="logos">
-      <img src="{{ asset('images/hikvision.png') }}">
-      <img src="{{ asset('images/tplink.png') }}">
-      <img src="{{ asset('images/mikrotik.png') }}">
+    <div class="card">
+      <img src="{{ asset('images/why_us-3.png') }}">
+      <div>
+        <h3>Free Consultan</h3>
+        <p>Memberikan solusi IT terbaik tanpa biaya konsultasi.</p>
+      </div>
     </div>
 
-    <h3>ETS</h3>
-    <div class="logos">
-      <img src="{{ asset('images/ets.png') }}">
+    <div class="card">
+      <img src="{{ asset('images/why_us-4.png') }}">
+      <div>
+        <h3>Official Warranty</h3>
+        <p>Untuk kemudahan garansi produk dan service maka dapat diclaimkan di kantor kami</p>
+      </div>
     </div>
 
-    <h3>Uninterruptible Power</h3>
-    <div class="logos">
-      <img src="{{ asset('images/kenika.png') }}">
-      <img src="{{ asset('images/ica.png') }}">
-      <img src="{{ asset('images/prolink.png') }}">
-      <img src="{{ asset('images/apc.png') }}">
+        <div class="card">
+      <img src="{{ asset('images/why_us-4.png') }}">
+      <div>
+        <h3>Service Pickup</h3>
+        <p>Gratis ongkos kirim untuk area Surabaya dan sekitar nya.Kami melayani pengambilan di tempat anda</p>
+      </div>
     </div>
 
-    <h3>Fogging Machine</h3>
-    <div class="logos">
-      <img src="{{ asset('images/longray.png') }}">
-      <img src="{{ asset('images/tac.png') }}">
-      <img src="{{ asset('images/swingfog.png') }}">
+        <div class="card">
+      <img src="{{ asset('images/why_us-4.png') }}">
+      <div>
+        <h3>Fast Response</h3>
+        <p>Kami akan melayani anda dengan cepat dan tepat sampai solusi IT anda terpenuhi.</p>
+      </div>
+    </div>
+
+        <div class="card">
+      <img src="{{ asset('images/why_us-4.png') }}">
+      <div>
+        <h3>Lifetime Support</h3>
+        <p>Kami memberikan garansi dukungan seumur hidup untuk anda yang sudah menjadi customer setia kami.</p>
+      </div>
     </div>
   </div>
+
+  <!-- Kerja Sama -->
+  <div class="kerjasama">
+    <h2 class="title-box">Kerja Sama dengan Kami</h2>
+
+    <h3>Komputer & Aksesoris</h3>
+    <div class="logos">
+        <img src="{{ asset('images/ijo tech icon.png') }}">
+        <img src="{{ asset('images/zyrex icon.png') }}">
+        <img src="{{ asset('images/lenovo icon.png') }}">
+        <img src="{{ asset('images/microsoft.png') }}">
+        <img src="{{ asset('images/intel icon.png') }}">
+        <img src="{{ asset('images/logitech.png') }}">
+        <img src="{{ asset('images/Dell icon.png') }}">
+        <img src="{{ asset('images/lg.png') }}">
+        <img src="{{ asset('images/intel icon.png') }}">
+      </div>
+
+      <h3>Printer & Scanner</h3>
+      <div class="logos">
+        <img src="{{ asset('images/inforce.png') }}">
+        <img src="{{ asset('images/epson.png') }}">
+        <img src="{{ asset('images/canon.png') }}">
+        <img src="{{ asset('images/maxel.png') }}">
+      </div>
+
+      <h3>Stavolt & Stabilizer</h3>
+      <div class="logos">
+        <img src="{{ asset('images/matsuyama.png') }}">
+        <img src="{{ asset('images/matsunaga.png') }}">
+        <img src="{{ asset('images/yoritsu icon.png') }}">
+        <img src="{{ asset('images/panasonic.png') }}">
+      </div>
+
+      <h3>Perangkat jaringan</h3>
+      <div class="logos">
+        <img src="{{ asset('images/hikvision.png') }}">
+        <img src="{{ asset('images/tplink.png') }}">
+        <img src="{{ asset('images/mikrotik.png') }}">
+      </div>
+
+      <h3>ETS</h3>
+      <div class="logos">
+        <img src="{{ asset('images/ets.png') }}">
+      </div>
+
+      <h3>uniteruptible power</h3>
+      <div class="logos">
+        <img src="{{ asset('images/kenika.png') }}">
+        <img src="{{ asset('images/ica.png') }}">
+        <img src="{{ asset('images/prolink.png') }}">
+        <img src="{{ asset('images/apc.png') }}">
+      </div>
+
+      <h3>fogging machine</h3>
+      <div class="logos">
+        <img src="{{ asset('images/longray.png') }}">
+        <img src="{{ asset('images/tac.png') }}">
+        <img src="{{ asset('images/swingfog.png') }}">
+      </div>
 </div>
       </section>
 
@@ -169,25 +211,31 @@
               <div class="accordion-item">
                 <button class="accordion-header">Divisi Pengadaan <span class="arrow">▼</span></button>
                 <div class="accordion-content">
-                  <p>Menyediakan solusi pengadaan barang IT & Elektronik.</p>
+                  <p>Menyediakan berbagai macam pengadaan hardware/software baik melalui jalur tender/penunjukan langsung untuk produk IT & Elektronik. Saat ini kami untuk beberapa produk berstatus Distributor & Authorized Dealer sehingga siap melayani Pengadaan di Instansi Pendidikan, Perkantoran, Perusahaan, Pemerintah, BUMN/D dll. Melalui chanel SIPLAH, PADIUMKM, LKPP(E-Katalog) & LPSE.</p>
                 </div>
               </div>
               <div class="accordion-item">
                 <button class="accordion-header">Divisi Pemeliharaan <span class="arrow">▼</span></button>
                 <div class="accordion-content">
-                  <p>Melayani perawatan & service perangkat IT.</p>
+                  <p>Divisi ini menyediakan jasa berupa perbaikan dan perawatan hardware ataupun sistem yang mengalami gangguan atau tidak stabil, maintenance bisa dilakukan secara berkala (terus-menerus/kontrak) atau sekali datang. Seperti perawatan pada UPS, Stavolt, Komputer, Mesin Fotokopi/Printer, Mesin Fogging dll.</p>
                 </div>
               </div>
               <div class="accordion-item">
                 <button class="accordion-header">Divisi Jaringan & Keamanan <span class="arrow">▼</span></button>
                 <div class="accordion-content">
-                  <p>Solusi jaringan & keamanan data perusahaan.</p>
+                  <p>Divisi ini melayani jasa instalasi baru/optimalisasi instalasi lama/perbaikan terkait Networking (Data), Voice dan Security System seperti Instalasi Jaringan, Access Point, Cloud System, Management Bandwidth, Hotspot, Data Center, Integrasi Software, IP-PABX, Access Door, CCTV dll.</p>
                 </div>
               </div>
               <div class="accordion-item">
                 <button class="accordion-header">Divisi Software <span class="arrow">▼</span></button>
                 <div class="accordion-content">
-                  <p>Pembuatan software, aplikasi, dan sistem informasi.</p>
+                  <p>Divisi ini menyediakan jasa berupa pembuatan aplikasi Android, IOS, Web-Base, IoT, Desktop Base, Sofrware Lab Bahasa, E-Learning dll.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">Divisi Elektronik & industri <span class="arrow">▼</span></button>
+                <div class="accordion-content">
+                  <p>Divisi ini menyediakan berbagai produk Elektronik & Industrial seperti Printer 3D, Printer CNC, Mesin KIOSK, Mesin Fotokopi, Stavolt, Electricity Treatment System (ETS), UPS, Mesin Fogging, Barrier Gate, Fire Alarm, Robotic Automation System dll</p>
                 </div>
               </div>
             </div>
@@ -197,106 +245,140 @@
           <div class="panel">
             <h3 class="title-box">Web Produk Kami</h3>
             <div class="link-list">
-              <a href="#">Stavolt matsuyama corp →</a>
-              <a href="#">Distributor alat fogging →</a>
-              <a href="#">Distributor UPS & APC →</a>
+              <a href="#">Stavoltmatsuyama.com →</a>
+              <a href="#">Distributoralatfogging.com →</a>
+              <a href="#">Distributorupsapc.com →</a>
+              <a href="#">Distributorstavolt.com →</a>
+              <a href="#">stafolt.co.id →</a>
             </div>
           </div>
         </div>
 
-        <!-- Kolom Kanan -->
-        <div class="right-panel">
-          <h3 class="title-box">Produk Kami</h3>
-          <div class="product-grid">
-            <div class="product-card"><img src="img/stavolt1.jpg"><p>Stavolt Matsuyama 500 VA</p></div>
-            <div class="product-card"><img src="img/stavolt2.jpg"><p>Stavolt Matsuyama 1000 VA</p></div>
-            <div class="product-card"><img src="img/ups1.jpg"><p>UPS ICA 1200 VA</p></div>
-            <div class="product-card"><img src="img/ups2.jpg"><p>UPS ICA 3000 VA</p></div>
-          </div>
-        </div>
+       <!-- Kolom Kanan -->
+<div class="right-panel">
+  <h3 class="title-box">Produk Kami</h3>
+  <div class="product-grid">
+    <a href="/produk/matsuyama-500" class="product-card">
+      <img src="{{ asset('images/Matsuyama1.jpg') }}">
+      <p>Stavolt Matsuyama 500 VA</p>
+    </a>
+    <a href="/produk/matsuyama-1000" class="product-card">
+      <img src="{{ asset('images/Matsuyama2.jpg') }}">
+      <p>Stavolt Matsuyama 1000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-1200" class="product-card">
+      <img src="{{ asset('images/Matsuyama3.jpg') }}">
+      <p>UStavolt Matsuyama 2000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000" class="product-card">
+      <img src="{{ asset('images/Matsuyama4.jpg') }}">
+      <p>Stavolt Matsuyama 5000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-matsunaga1" class="product-card">
+      <img src="{{ asset('images/Matsunaga1.jpg') }}">
+      <p>Stavolt Matsunaga 500 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-matsunaga2" class="product-card">
+      <img src="{{ asset('images/Matsunaga2.jpg') }}">
+      <p>Stavolt Matsunaga 1000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-matsunaga3" class="product-card">
+      <img src="{{ asset('images/Matsunaga3.jpg') }}">
+      <p>Stavolt Matsunaga 2000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-matsunaga4" class="product-card">
+      <img src="{{ asset('images/Matsunaga4.jpg') }}">
+      <p>Stavolt Matsunaga 5000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-1" class="product-card">
+      <img src="{{ asset('images/UPS1.jpg') }}">
+      <p>UPS ICA 500 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-2" class="product-card">
+      <img src="{{ asset('images/UPS2.jpg') }}">
+      <p>UPS ICA 1000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-3" class="product-card">
+      <img src="{{ asset('images/UPS3.jpg') }}">
+      <p>UPS ICA 2000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-4" class="product-card">
+      <img src="{{ asset('images/UPS4.jpg') }}">
+      <p>UPS ICA 3000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-5" class="product-card">
+      <img src="{{ asset('images/UPS5.jpg') }}">
+      <p>UPS ICA 5000 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-5" class="product-card">
+      <img src="{{ asset('images/Fogging1.jpg') }}">
+      <p>Kyoto fogging 500 VA</p>
+    </a>
+    <a href="/produk/ups-ica-3000-5" class="product-card">
+      <img src="{{ asset('images/Fogging2.jpg') }}">
+      <p>kenika fogging 1000 VA</p>
+    </a>
+  </div>
+</div>
+
+
         </div>
       </section>
 
-      <!-- =============== SLIDE 4 =============== -->
-<!-- Artikel -->
-<div class="artikel-section">
-  <h3>Artikel Kami</h3>
+      <!-- SLIDE 4 : Artikel + Head Office -->
+<!-- =============== SLIDE 4 =============== -->
+<section class="slide slide-4" id="slide4">
+  <div class="content-wrapper">
 
-  <!-- tombol scroll -->
-  <button class="scroll-btn left" onclick="scrollArtikel(-1)">&#10094;</button>
-  <button class="scroll-btn right" onclick="scrollArtikel(1)">&#10095;</button>
+    <!-- Artikel -->
+    <div class="artikel-section">
+      <h3>Artikel Kami</h3>
 
-  <div class="artikel-grid" id="artikelGrid">
-    <div class="artikel-card">
-      <img src="img/stavolt1.jpg" alt="">
-      <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
-      <a href="#" class="btn-link">Buka Artikel →</a>
-    </div>
-    <div class="artikel-card">
-      <img src="img/stavolt2.jpg" alt="">
-      <h4>Tips Memilih Stavolt</h4>
-      <a href="#" class="btn-link">Buka Artikel →</a>
-    </div>
-    <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
+      <!-- Tombol scroll -->
+      <button class="scroll-btn left">&#10094;</button>
+      <button class="scroll-btn right">&#10095;</button>
+
+      <div class="artikel-container" id="artikelContainer">
+        <div class="artikel-card">
+          <img src="{{ asset('images/Matsuyama4.jpg') }}" alt="">
           <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
           <a href="#" class="btn-link">Buka Artikel →</a>
         </div>
         <div class="artikel-card">
-          <img src="img/stavolt2.jpg" alt="">
+          <img src="{{ asset('images/Matsuyama1.jpg') }}" alt="">
           <h4>Tips Memilih Stavolt</h4>
           <a href="#" class="btn-link">Buka Artikel →</a>
         </div>
-                <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
-          <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
-          <a href="#" class="btn-link">Buka Artikel →</a>
-        </div>
-                <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
-          <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
+        <div class="artikel-card">
+          <img src="{{ asset('images/Matsuyama2.jpg') }}" alt="">
+          <h4>Perawatan Stavolt Agar Awet</h4>
           <a href="#" class="btn-link">Buka Artikel →</a>
         </div>
         <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
-          <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
+          <img src="{{ asset('images/Matsunaga2.jpg') }}" alt="">
+          <h4>Kelebihan Stavolt Dibanding Stabilizer Lain</h4>
           <a href="#" class="btn-link">Buka Artikel →</a>
         </div>
-        <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
-          <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
-          <a href="#" class="btn-link">Buka Artikel →</a>
+      </div>
         </div>
-        <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
-          <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
-          <a href="#" class="btn-link">Buka Artikel →</a>
+      <div class="head-office">
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps/embed?pb=..." allowfullscreen></iframe>
+      </div>
+      <div class="office-info">
+        <h3>Head Office</h3>
+        <p>Jl. Jemur Andayani 50 Ruko Surya Inti Permata Blok D 86-87 Surabaya</p>
+        <p><strong>Email :</strong> sales@mixitech.co.id</p>
+        <p><strong>Phone :</strong> 082231683554 | 085813309135 | 08511788125</p>
+        <div class="social-icons">
+          <a href="#"><img src="{{ asset('images/youtube.png') }}"></a>
+          <a href="#"><img src="{{ asset('images/ig.png') }}"></a>
+          <a href="#"><img src="{{ asset('images/tiktok.png') }}"></a>
         </div>
-        <div class="artikel-card">
-          <img src="img/stavolt1.jpg" alt="">
-          <h4>Mengenal lebih Dekat Stavolt Matsuyama</h4>
-          <a href="#" class="btn-link">Buka Artikel →</a>
-        </div>
-  </div>
-</div>
-
-<!-- Head Office -->
-<div class="head-office">
-  <div class="map-box">
-    <iframe src="https://www.google.com/maps/embed?pb=..." allowfullscreen></iframe>
-  </div>
-  <div class="office-info">
-    <h3>Head Office</h3>
-    <p>Jl. Jemur Andayani 50 Ruko Surya Inti Permata Blok D 86-87 Surabaya</p>
-    <p><strong>Email :</strong> sales@mixitech.co.id</p>
-    <p><strong>Phone :</strong> 082231683554 | 085813309135 | 08511788125</p>
-    <div class="social-icons">
-      <a href="#"><img src="{{ asset('images/youtube.png') }}"></a>
-      <a href="#"><img src="{{ asset('images/ig.png') }}"></a>
-      <a href="#"><img src="{{ asset('images/tiktok.png') }}"></a>
+      </div>
     </div>
-  </div>
-</div>
+    </div>
+</section>
 
 
     </div>
