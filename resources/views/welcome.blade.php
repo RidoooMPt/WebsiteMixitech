@@ -23,10 +23,10 @@
     </div>
   </div>
 
-  <a href="#slide1" class="nav-item active">
-    <span>Beranda</span>
-    <i class="fa-solid fa-chevron-right"></i>
-  </a>
+ <a href="#slide1" class="nav-item active">
+  <span>Beranda</span>
+  <i class="fa-solid fa-chevron-right"></i>
+</a>
 
   <a href="#slide2" class="nav-item">
     <span>Visi Misi</span>
@@ -44,34 +44,39 @@
   </a>
 </div>
 
-<section class="slide slide-1">
+<!-- ================== SLIDE 1 ================== -->
+<section class="slide slide-1" id="slide1">
   <div class="container">
+
     <!-- Banner -->
     <div class="banner">
-      <img src="images/komputer.jpg" alt="Banner Produk">
+      <img src="{{ asset('images/komputer.jpg') }}" alt="Banner Produk">
     </div>
 
     <!-- Artikel Kami -->
     <div class="artikel-section">
       <h2>Artikel Kami</h2>
-      <div class="artikel-list">
+      <div class="artikel-list" id="artikelContainer">
         <div class="artikel-card">
-          <img src="images/Matsuyama1.jpg" alt="Artikel 1">
+          <img src="{{ asset('images/Matsuyama1.jpg') }}" alt="Artikel 1">
           <h4>Mengenal lebih dekat Stavolt Matsuyama</h4>
           <a href="#" class="artikel-btn">Buka Artikel →</a>
         </div>
+
         <div class="artikel-card">
-          <img src="images/Matsunaga2.jpg" alt="Artikel 2">
+          <img src="{{ asset('images/Matsunaga2.jpg') }}" alt="Artikel 2">
           <h4>Tips Memilih Stavolt</h4>
           <a href="#" class="artikel-btn">Buka Artikel →</a>
         </div>
+
         <div class="artikel-card">
-          <img src="images/UPS3.jpg" alt="Artikel 3">
+          <img src="{{ asset('images/UPS3.jpg') }}" alt="Artikel 3">
           <h4>Smart Multimung Step Regulator</h4>
           <a href="#" class="artikel-btn">Buka Artikel →</a>
         </div>
+
         <div class="artikel-card">
-          <img src="images/Matsuyama2.jpg" alt="Artikel 4">
+          <img src="{{ asset('images/Matsuyama2.jpg') }}" alt="Artikel 4">
           <h4>Kenika UPS 3000 VA</h4>
           <a href="#" class="artikel-btn">Buka Artikel →</a>
         </div>
@@ -83,12 +88,13 @@
       <button class="about-btn">Siapa Kami?</button>
       <p>
         Berdiri pada tahun 2011, PT. Anriz Global Connection memiliki brand patent produk IJOTECH & AGCSMART.
-        Pada tahun 2019 berdiri PT Mixitech Graha Teknik berpengalaman dalam menangani pengadaan Barang/Jasa melalui
-        LKPP, LPSE, SIPLAH, SIKAP, EPROC dan Swasta baik secara langsung maupun tender dengan standar ISO & SMK3.
+        Pada tahun 2019 berdiri PT Mixitech Graha Teknik berpengalaman dalam menangani pengadaan Barang/Jasa
+        melalui LKPP, LPSE, SIPLAH, SIKAP, EPROC dan Swasta baik secara langsung maupun tender dengan standar ISO & SMK3.
       </p>
     </div>
   </div>
 </section>
+
 <!-- =============== SLIDE 2 =============== -->
 <section class="slide slide-2" id="slide2">
   <div class="container">
@@ -316,7 +322,7 @@
     <!-- ================== RIGHT PANEL ================== -->
     <div class="right-panel">
       <h2 class="section-title">Produk kami</h2>
-
+      <br>
       <h3>Stavolt</h3>
       <div class="product-grid">
         <a href="#" class="product-card">
@@ -354,6 +360,18 @@
         <a href="#" class="product-card">
           <img src="images/UPS5.jpg" alt="ICA 1" />
           <p>ICA SMC2000i</p>
+        </a>
+      </div>
+
+      <h3>Alat fogging</h3>
+      <div class="product-grid">
+        <a href="#" class="product-card">
+          <img src="images/Fogging1.jpg" alt="ICA 1" />
+          <p>ICA KY700</p>
+        </a>
+        <a href="#" class="product-card">
+          <img src="images/Fogging2.jpg" alt="ICA 1" />
+          <p>ICA 1000VA</p>
         </a>
       </div>
   </div>

@@ -265,6 +265,35 @@ body {
   color: #333;
 }
 
+/* ================== RESPONSIVE MOBILE slide 1 ================== */
+@media (max-width: 768px) {
+  .artikel-list {
+    display: flex;
+    flex-wrap: nowrap; /* supaya tetap 1 baris */
+    overflow-x: auto;  /* aktifkan scroll horizontal */
+    scroll-snap-type: x mandatory; /* efek snap */
+    -webkit-overflow-scrolling: touch;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .artikel-card {
+    flex: 0 0 80%; /* lebar tiap kartu di mobile */
+    scroll-snap-align: start;
+  }
+
+  /* Hilangkan margin besar di mobile agar lebih rapat */
+  .artikel-section {
+    margin-bottom: 30px;
+  }
+
+  .banner img {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+}
+
+
 /* ================== SLIDE 2 ================== */
 .slide-2 {
   padding: 60px 40px;
@@ -425,7 +454,7 @@ body {
   background: #f3f3f3;
 }
 
-/* ================== RESPONSIVE ================== */
+/* ================== RESPONSIVE slide 2 ================== */
 @media (max-width: 992px) {
   .slide-2 .container {
     flex-direction: column;
@@ -632,9 +661,44 @@ body {
   }
 }
 
-/* ================== SLIDE 4 ================== */
+/* ================== RESPONSIVE MOBILE Slide 3 ================== */
+@media (max-width: 768px) {
+  /* Ubah grid jadi scroll horizontal */
+  .product-grid {
+    display: flex;
+    flex-wrap: nowrap;          /* satu baris */
+    overflow-x: auto;           /* bisa digeser ke samping */
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 15px;
+    padding: 10px;
+  }
 
-/* ================== FOOTER STYLE ================== */
+  .product-card {
+    flex: 0 0 80%;              /* lebar tiap kartu */
+    scroll-snap-align: start;
+    min-width: 220px;           /* batas minimum biar tidak terlalu kecil */
+  }
+
+  /* Hilangkan margin besar agar pas di layar kecil */
+  .right-panel {
+    padding: 15px;
+  }
+
+  /* Penyesuaian gambar */
+  .product-card img {
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .product-card p {
+    font-size: 14px;
+    margin: 5px 0;
+  }
+}
+
+/* ================== SLIDE 4 ================== */
 .footer {
   width: 100%;
   background: linear-gradient(90deg, #1e3c72, #2a5298, #6f42c1);
@@ -722,4 +786,94 @@ body {
   .social-icons {
     justify-content: center;
   }
+}
+
+/* ===== SIDEBAR ANIMATION ===== */
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px; /* posisi awal tersembunyi */
+  width: 250px;
+  height: 100%;
+  background: #c2dbf3;
+  color: white;
+  transition: left 0.4s ease; /* animasi slide-in */
+  z-index: 999;
+}
+
+#sidebar.active {
+  left: 0; /* tampil */
+}
+
+#hamburgerBtn.active {
+  transform: rotate(90deg);
+  transition: transform 0.3s ease;
+}
+
+/* ===== ANIMASI MASUK UMUM ===== */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSlideLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeSlideRight {
+  0% {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Banner dan konten awal */
+.banner,
+.artikel-section,
+.about-section {
+  opacity: 0;
+  animation: fadeSlideUp 1s ease forwards;
+}
+
+/* Produk di slide 3 */
+.right-panel {
+  opacity: 0;
+  animation: fadeSlideRight 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+/* Accordion kiri di slide 3 */
+.left-panel {
+  opacity: 0;
+  animation: fadeSlideLeft 1s ease forwards;
+  animation-delay: 0.2s;
+}
+
+/* Animasi muncul bertahap untuk kartu artikel */
+.artikel-card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.artikel-card.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
