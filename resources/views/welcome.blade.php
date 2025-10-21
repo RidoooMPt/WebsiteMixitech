@@ -60,25 +60,25 @@
         <div class="artikel-card">
           <img src="{{ asset('images/Matsuyama1.jpg') }}" alt="Artikel 1">
           <h4>Mengenal lebih dekat Stavolt Matsuyama</h4>
-          <a href="#" class="artikel-btn">Buka Artikel →</a>
+          <a href="https://distributorstavolt.com/blog/stavolt-matsuyama-dan-matsunaga-ini-bedanya/" class="artikel-btn">Buka Artikel →</a>
         </div>
 
         <div class="artikel-card">
           <img src="{{ asset('images/Matsunaga2.jpg') }}" alt="Artikel 2">
           <h4>Tips Memilih Stavolt</h4>
-          <a href="#" class="artikel-btn">Buka Artikel →</a>
+          <a href="https://distributorstavolt.com/blog/cara-memilih-stavolt/" class="artikel-btn">Buka Artikel →</a>
         </div>
 
         <div class="artikel-card">
           <img src="{{ asset('images/UPS3.jpg') }}" alt="Artikel 3">
-          <h4>Smart Multimung Step Regulator</h4>
-          <a href="#" class="artikel-btn">Buka Artikel →</a>
+          <h4>Fungsi Utama Stavolt?</h4>
+          <a href="https://distributorstavolt.com/blog/kenapa-kita-harus-memiliki-stavolt-ini-fungsi-manfaatnya/" class="artikel-btn">Buka Artikel →</a>
         </div>
 
         <div class="artikel-card">
           <img src="{{ asset('images/Matsuyama2.jpg') }}" alt="Artikel 4">
           <h4>Kenika UPS 3000 VA</h4>
-          <a href="#" class="artikel-btn">Buka Artikel →</a>
+          <a href="https://distributorstavolt.com/blog/stavolt-kenika/" class="artikel-btn">Buka Artikel →</a>
         </div>
       </div>
     </div>
@@ -325,19 +325,19 @@
       <br>
       <h3>Stavolt</h3>
       <div class="product-grid">
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/stavolt-matsunaga-jepang-2000f/" class="product-card">
           <img src="images/Matsunaga1.jpg" alt="Stavolt 1" />
           <p>Stavolt Matsuyama 3kVA</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/stavolt-matsunaga-cina-3000-volt/" class="product-card">
           <img src="images/Matsunaga2.jpg" alt="Stavolt 2" />
           <p>Stavolt Matsuyama 5kVA</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/stavolt-matsuyama-avr-5-gs/" class="product-card">
           <img src="images/Matsunaga3.jpg" alt="Stavolt 3" />
           <p>Stavolt Matsuyama 10kVA</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/stavolt-matsuyama-avr-05gs/" class="product-card">
           <img src="images/Matsunaga4.jpg" alt="Stavolt 3" />
           <p>Stavolt Matsuyama 10kVA</p>
         </a>
@@ -345,19 +345,19 @@
 
       <h3>Ups & Apc</h3>
       <div class="product-grid">
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/ups-ica-3200va-ct1682b/" class="product-card">
           <img src="images/UPS1.jpg" alt="ICA 1" />
           <p>ICA KY700</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/ups-apc-smart-ups-1500va-lcd-smt1500i/" class="product-card">
           <img src="images/UPS2.jpg" alt="ICA 1" />
           <p>ICA 1000VA</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/ups-apc-smart-ups-200va-lcd-smc2000i/" class="product-card">
           <img src="images/UPS3.jpg" alt="ICA 1" />
           <p>ICA 1500VA</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributorstavolt.com/ups-apc-1500va-lcd-br1500gi-lcd/" class="product-card">
           <img src="images/UPS5.jpg" alt="ICA 1" />
           <p>ICA SMC2000i</p>
         </a>
@@ -365,13 +365,13 @@
 
       <h3>Alat fogging</h3>
       <div class="product-grid">
-        <a href="#" class="product-card">
+        <a href="https://distributoralatfogging.com/swingfog-sn50/" class="product-card">
           <img src="images/Fogging1.jpg" alt="ICA 1" />
-          <p>ICA KY700</p>
+          <p>Swingfog</p>
         </a>
-        <a href="#" class="product-card">
+        <a href="https://distributoralatfogging.com/kyodo-ulv-25/" class="product-card">
           <img src="images/Fogging2.jpg" alt="ICA 1" />
-          <p>ICA 1000VA</p>
+          <p>Kyodo</p>
         </a>
       </div>
   </div>

@@ -513,7 +513,7 @@ body {
   border-radius: 15px;
   margin-bottom: 12px;
   overflow: hidden;
-  background: linear-gradient(135deg, #4e5de6, #8e2de2); /* biru ke ungu */
+  background: linear-gradient(135deg, #56ccf2, #2f80ed); /* biru ke ungu */
   color: #fff;
   transition: transform 0.3s ease;
 }
