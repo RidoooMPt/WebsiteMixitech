@@ -38,7 +38,7 @@
     <i class="fa-solid fa-chevron-right"></i>
   </a>  
 
-  <a href="#" class="contact-admin">
+  <a href="https://api.whatsapp.com/send?phone=6282231683554&text=Halo,%20ada%20yang%20ingin%20saya%20tanyakan%20terkait%20produk%20di%20distributorstavolt.com" class="contact-admin">
     <i class="fa-solid fa-phone"></i>
     Hubungi Admin
   </a>

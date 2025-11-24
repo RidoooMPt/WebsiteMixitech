@@ -25,7 +25,7 @@
     <a href="#slide2" class="nav-item">Visi Misi</a>
     <a href="#slide3" class="nav-item">Divisi</a>
     <a href="#slide4" class="nav-item">Jasa Kami</a>
-    <a href="#" class="contact-admin">Hubungi Admin</a>
+    <a href="https://api.whatsapp.com/send?phone=6282231683554&text=Halo,%20ada%20yang%20ingin%20saya%20tanyakan%20terkait%20produk%20di%20distributorstavolt.com" class="contact-admin">Hubungi Admin</a>
   </div>
 
   
